@@ -191,12 +191,12 @@ motto:       "Build it, break it, understand it, improve it."
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Jr-412&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=6DB33F&icon_color=6DB33F&text_color=9BA4B5" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Jr-412&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=0A66C2&icon_color=0A66C2&text_color=414A58" alt="GitHub stats" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-coral-31.vercel.app/api?username=Jr-412&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=6DB33F&icon_color=6DB33F&text_color=9BA4B5" />
+  <img height="170" src="https://github-readme-stats-six-coral-31.vercel.app/api?username=Jr-412&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=0A66C2&icon_color=0A66C2&text_color=414A58" alt="GitHub stats" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Jr-412&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=6DB33F&text_color=9BA4B5" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jr-412&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0A66C2&text_color=414A58" alt="Most used languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-six-coral-31.vercel.app/api/top-langs/?username=Jr-412&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=6DB33F&text_color=9BA4B5" />
+  <img height="170" src="https://github-readme-stats-six-coral-31.vercel.app/api/top-langs/?username=Jr-412&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0A66C2&text_color=414A58" alt="Most used languages" />
 </picture>
 
 </div>
