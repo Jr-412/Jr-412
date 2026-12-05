@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=blur&color=0:059669,33:14B8A6,66:3B82F6,100:7C3AED&height=200&section=header&text=Juan%20Diego%20Rojas&fontColor=ffffff&fontSize=44&fontAlignY=40&desc=Systems%20Engineering%20%C2%B7%20Pontificia%20Universidad%20Javeriana&descAlignY=62&descSize=15" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=E879F9&center=true&vCenter=true&width=620&lines=Fullstack+Development+(Java+%26+React);Distributed+Systems+%26+Concurrency;Machine+Learning+%26+Data+Science" alt="Fullstack development, distributed systems and machine learning" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=Fullstack+Development+(Java+%26+React);Distributed+Systems+%26+Concurrency;Machine+Learning+%26+Data+Science" alt="Fullstack development, distributed systems and machine learning" />
 
 <br/><br/>
 
