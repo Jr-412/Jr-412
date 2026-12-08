@@ -39,7 +39,7 @@ motto:       "Build it, break it, understand it, improve it."
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚦 <a href="https://github.com/juan-ballesteross/gestion-trafico-urbano-distribuido">Distributed Urban Traffic Platform</a></h3>
+      <h3>🚦 <a href="https://github.com/Jr-412/Sistema-Gestion-Trafico">Distributed Urban Traffic Platform</a></h3>
       <p><b>Real-time traffic management on three physical nodes</b></p>
       <p>Simulated sensors publish traffic data, a rules engine detects congestion and the system makes autonomous decisions on traffic lights. Components communicate asynchronously through <b>ZeroMQ</b>.</p>
       <p><b>Highlights:</b> four messaging patterns (PUB/SUB, PUSH/PULL, REQ/REP, XSUB/XPUB proxy), <b>automatic database failover</b> to a replica node, and a single-thread vs multithread benchmark with nanosecond-level instrumentation.</p>
