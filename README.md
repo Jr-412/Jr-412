@@ -65,12 +65,13 @@ motto:       "Build it, break it, understand it, improve it."
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🤖 Supervised Classification: Census Income</h3>
+      <h3>🤖 <a href="https://github.com/Jr-412/Clasificacion-de-adultos--Adult-census-income">Supervised Classification: Adult Census Income</a></h3>
       <p><b>End-to-end machine learning pipeline</b></p>
-      <p>Predicts whether a person earns more than $50K a year from demographic, educational and work-related features (UCI Adult Census Income dataset).</p>
-      <p><b>Highlights:</b> full EDA, One-Hot Encoding preprocessing, artificial neural networks and a Gaussian Naive Bayes model tuned with <b>GridSearchCV</b> and 5-fold <b>StratifiedKFold</b>, selected by F1-score.</p>
+      <p>Predicts whether a person earns more than $50K a year from demographic, educational and work-related features on the Adult Census Income dataset.</p>
+      <p><b>Highlights:</b> graphical EDA, leak-free preprocessing (missing-value handling, robust scaling, log1p + z-score standardization, and One-Hot Encoding), and model comparison across a <b>Perceptron</b>, <b>TensorFlow/Keras</b> feed-forward neural networks, and <b>Gaussian Naive Bayes</b> tuned with <b>GridSearchCV</b> and 5-fold <b>StratifiedKFold</b> (F1-score).</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+        <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
         <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
         <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
         <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
